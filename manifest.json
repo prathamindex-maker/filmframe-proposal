@@ -1,0 +1,29 @@
+{
+    "schemaVersion": "1.0",
+    "format": "html",
+    "metadata": {
+        "title": "Full Time Photographer — Growth Proposal",
+        "description": "Marketing growth partnership proposal by Pratham Maheshwari for Full Time Photographer by Filframe Studio",
+        "author": "Pratham Maheshwari"
+    },
+    "canvas": {
+        "width": 1920,
+        "height": 1080
+    },
+    "playlist": [
+        "cover.html",
+        "the-moment.html",
+        "the-brand.html",
+        "objectives.html",
+        "growth-ecosystem.html",
+        "social-ecosystem.html",
+        "social-deliverables.html",
+        "seo-engine.html",
+        "meta-ads.html",
+        "process.html",
+        "investment.html",
+        "payment-terms.html",
+        "reporting.html",
+        "close.html"
+    ]
+}

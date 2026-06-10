@@ -1,0 +1,86 @@
+/* Filframe Growth Proposal — Design System */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+    --ink: #0A0A0A;
+    --ink-2: #141414;
+    --ink-3: #1C1C1C;
+    --line: #262626;
+    --mute: #6B6B6B;
+    --paper: #F5F2EC;
+    --paper-2: #ECE7DD;
+    --yellow: #FFD60A;
+    --yellow-2: #FFE34A;
+    --yellow-deep: #E5B800;
+
+    --sans: 'Inter', system-ui, sans-serif;
+    --serif: 'Instrument Serif', serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* ——— shared chrome utilities (used inside data-objects only) ——— */
+.eyebrow {
+    font-family: var(--mono);
+    font-size: 14px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.display {
+    font-family: var(--sans);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 0.95;
+}
+
+.serif {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+}
+
+.mono {
+    font-family: var(--mono);
+}
+
+.grain {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 3px 3px;
+}
+
+.hairline {
+    border: 1px solid var(--line);
+}
+
+/* ticker dot */
+.dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--yellow);
+    box-shadow: 0 0 0 4px rgba(255, 214, 10, 0.18);
+}
+
+/* yellow underline accent */
+.yu {
+    background: linear-gradient(transparent 70%, var(--yellow) 70%);
+    padding: 0 4px;
+}
